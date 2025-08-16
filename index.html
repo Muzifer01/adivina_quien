@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adivina quién</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <nav class="navbar">
+    <div class="nav-left">
+      <button class="btn" onclick="restore()">🔄 Reiniciar</button>
+      <button class="btn danger" onclick="clearGrid()">🧹 Limpiar</button>
+    </div>
+    <div class="nav-right">
+      <label for="inp_json_file" class="file-label">📂 Cargar JSON</label>
+      <input type="file" id="inp_json_file" onchange="loadFile(event)" accept=".json" hidden>
+    </div>
+  </nav>
+  <div class="grid" id="div_grids">
+    <div class="empty-state">Carga un archivo JSON para comenzar</div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>
